@@ -1,0 +1,2 @@
+# Entry points without a GLPI rights check, one per line: "front/x.php : reason".
+front/webhook.php : called by OpManager without a GLPI session; authenticated by the X-OPM-Token header only
